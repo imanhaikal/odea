@@ -396,6 +396,10 @@
   flex-wrap: wrap;
 }
 #view-abonnements .sp-inactive-l b { color: var(--text); font-weight: 600; }
+@media (max-width: 640px) {
+  #view-abonnements .sp-inactive-sum { flex-wrap: wrap; }
+  #view-abonnements .sp-matrix-hint { white-space: normal; }
+}
 #view-abonnements .sp-inactive-grid {
   padding: 0 16px 16px;
   border-top: 1px solid var(--line);
